@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
+- [#132](https://github.com/nf-core/metaboigniter/issues/132) Document that the FeatureFinderMetaboIdent extraction m/z window is a total width, so 10 ppm means ±5 ppm
+- [#135](https://github.com/nf-core/metaboigniter/issues/135) Show numeric and boolean identification-splitting parameters in a YAML params-file example compatible with strict Nextflow syntax
+- [#139](https://github.com/nf-core/metaboigniter/issues/139) Correct the misspelled internal `quantificaiton_data` channel name
 - Intermediate outputs of `PYOPENMS_C13DETECTION`, `PYOPENMS_EXTRACTFEATUREMZ`, `PYOPENMS_SPLITFEATUREXML` and `PYOPENMS_GENERATESEARCHPARAMSUNMAPPED` are only published with `--save_intermeds`; identification runs no longer copy every input mzML into `pyopenms/`
 - Intermediate results are published with `--publish_dir_mode` (default `copy`) instead of as symlinks into the work directory, and without the per-task `versions.yml` files
 - [#95](https://github.com/nf-core/metaboigniter/issues/95) MS2 input files without an mzML index are indexed with OpenMS `FileConverter` before identification instead of failing in `PYOPENMS_GENERATESEARCHPARAMS`

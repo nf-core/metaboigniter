@@ -40,7 +40,7 @@ nextflow_workflow {
             def identification = workflow.out.identification_mzml
             def ms12 = identification.findAll { e -> e[0].level == 'MS12' }
             def ms2 = identification.findAll { e -> e[0].level == 'MS2' }
-            def transformed = md5ById(workflow.out.quantificaiton_data)
+            def transformed = md5ById(workflow.out.quantification_data)
             def untransformed = md5ById(workflow.out.mzml_files)
             assertAll(
                 { assert workflow.success },

@@ -35,7 +35,7 @@ output:
       type: channel
       description: |
         [ meta, featureXML ] per MS1 sample
-  - quantificaiton_data:
+  - quantification_data:
       type: channel
       description: |
         [ meta, mzML ] per MS1 sample, aligned when alignment runs
