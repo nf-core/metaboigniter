@@ -906,7 +906,7 @@
                     "type": "number",
                     "minimum": 0.0,
                     "hidden": false,
-                    "description": "m/z window size for chromatogram extraction (unit: ppm if 1 or greater, else Da/Th)"
+                    "description": "Total m/z window width for chromatogram extraction (unit: ppm if 1 or greater, else Da/Th). The window extends by half this value on each side of the target, so 10 ppm means ±5 ppm."
                 },
                 "extract_rt_window_featurefindermetaboident_openms": {
                     "type": "number",

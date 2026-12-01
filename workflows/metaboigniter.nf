@@ -45,9 +45,9 @@ workflow METABOIGNITER {
     //
     QUANTIFICATION(mzml_files,params.skip_centroiding,params.ms2_collection_model,params.skip_alignment)
     def quantified_features = QUANTIFICATION.out.quantified_features
-    def quantificaiton_data = QUANTIFICATION.out.quantificaiton_data
+    def quantification_data = QUANTIFICATION.out.quantification_data
     def identification_mzml = QUANTIFICATION.out.identification_mzml
-    def quantification_information = quantified_features.join(quantificaiton_data,by:[0],failOnMismatch:true,failOnDuplicate:true)
+    def quantification_information = quantified_features.join(quantification_data,by:[0],failOnMismatch:true,failOnDuplicate:true)
     ch_versions = ch_versions.mix(QUANTIFICATION.out.versions)
 
     //
